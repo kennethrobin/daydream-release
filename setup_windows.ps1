@@ -110,7 +110,7 @@ if (-not $c4dPrefsDir) {
 } else {
     $c4dPluginDir = "$c4dPrefsDir\plugins\daydream"
     New-Item -ItemType Directory -Force -Path $c4dPluginDir | Out-Null
-    Copy-Item "$REPO_DIR\plugin\daydream\daydream.pyp" "$c4dPluginDir\daydream.pyp" -Force
+    Copy-Item "$REPO_DIR\plugin\daydream\*" $c4dPluginDir -Recurse -Force
     Write-Host "      Plugin deployed to: $c4dPluginDir"
 }
 

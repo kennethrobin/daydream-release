@@ -2,12 +2,12 @@
 # ==================================================
 # One-shot installer you can run from a fresh PowerShell prompt via:
 #
-#   iwr -useb https://raw.githubusercontent.com/Mina-Systems/daydream/main/install.ps1 | iex
+#   iwr -useb https://raw.githubusercontent.com/kennethrobin/daydream-release/main/install.ps1 | iex
 #
 # Does the following:
 #   1. Checks prerequisites (Python 3.10+, Git, NVIDIA driver)
 #   2. Offers to install missing ones via winget (if available)
-#   3. Clones Mina-Systems/daydream to %USERPROFILE%\daydream
+#   3. Clones kennethrobin/daydream-release to %USERPROFILE%\daydream
 #      (override with $env:DAYDREAM_INSTALL_DIR before running)
 #   4. Runs setup_windows.ps1 inside the clone
 #   5. Prints next-step instructions
@@ -20,8 +20,8 @@ $ErrorActionPreference = "Stop"
 # Config
 # ---------------------------------------------------------------------------
 
-$REPO_URL     = "https://github.com/Mina-Systems/daydream.git"
-$RAW_BASE_URL = "https://raw.githubusercontent.com/Mina-Systems/daydream/main"
+$REPO_URL     = "https://github.com/kennethrobin/daydream-release.git"
+$RAW_BASE_URL = "https://raw.githubusercontent.com/kennethrobin/daydream-release/main"
 $DEFAULT_DIR  = Join-Path $env:USERPROFILE "daydream"
 $INSTALL_DIR  = if ($env:DAYDREAM_INSTALL_DIR) { $env:DAYDREAM_INSTALL_DIR } else { $DEFAULT_DIR }
 

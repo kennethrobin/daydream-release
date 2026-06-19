@@ -1,16 +1,17 @@
 # Daydream — Cinema 4D Plugin Installer (standalone)
-# Deploys the .pyp plugin to your C4D preferences folder.
+# Deploys the compiled plugin bundle to your C4D preferences folder.
 # Use this after a `git pull` to update the plugin without re-running full setup.
 #
 # Usage:
 #   .\install_plugin.ps1
 
 $REPO_DIR = $PSScriptRoot
-$PLUGIN_SRC = "$REPO_DIR\plugin\daydream\daydream.pyp"
+$PLUGIN_SRC_DIR = "$REPO_DIR\plugin\daydream"
+$PLUGIN_CORE = "$PLUGIN_SRC_DIR\daydream_core.cp311-win_amd64.pyd"
 
-if (-not (Test-Path $PLUGIN_SRC)) {
+if (-not (Test-Path $PLUGIN_CORE)) {
     Write-Host ""
-    Write-Host "ERROR: Plugin file not found at $PLUGIN_SRC" -ForegroundColor Red
+    Write-Host "ERROR: Compiled plugin core not found at $PLUGIN_CORE" -ForegroundColor Red
     Write-Host "Make sure you're running this from the Daydream directory." -ForegroundColor Red
     Write-Host ""
     exit 1
@@ -59,14 +60,13 @@ Write-Host "Found Cinema 4D $c4dVersion"
 Write-Host "  Prefs: $c4dPrefsDir"
 
 $c4dPluginDir = "$c4dPrefsDir\plugins\daydream"
-$c4dPluginFile = "$c4dPluginDir\daydream.pyp"
 
 New-Item -ItemType Directory -Force -Path $c4dPluginDir | Out-Null
-Copy-Item $PLUGIN_SRC $c4dPluginFile -Force
+Copy-Item "$PLUGIN_SRC_DIR\*" $c4dPluginDir -Recurse -Force
 
 Write-Host ""
 Write-Host "Plugin deployed!" -ForegroundColor Green
-Write-Host "  Target: $c4dPluginFile"
+Write-Host "  Target: $c4dPluginDir"
 Write-Host ""
 Write-Host "Next step: Restart Cinema 4D (fully quit and relaunch)." -ForegroundColor Cyan
 Write-Host "Then open Extensions > Daydream." -ForegroundColor Cyan

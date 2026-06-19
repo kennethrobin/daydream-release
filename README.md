@@ -26,10 +26,10 @@ Build a scene with grey cubes. Daydream can interpret those cubes as a brutalist
 ## Quick Install
 **Option A — one PowerShell command** (fastest):
 ```powershell
-iwr -useb https://raw.githubusercontent.com/Mina-Systems/daydream/main/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/kennethrobin/daydream-release/main/install.ps1 | iex
 ```
 **Option B — double-click a file** (no PowerShell knowledge needed):
-Download [**install-daydream.bat**](https://github.com/Mina-Systems/daydream/raw/main/install-daydream.bat) and double-click it.
+Download [**install-daydream.bat**](https://github.com/kennethrobin/daydream-release/raw/main/install-daydream.bat) and double-click it.
 Either option checks for prerequisites (Python, Git, NVIDIA driver), clones the repo to `%USERPROFILE%\daydream`, installs dependencies, deploys the plugin, creates Start Menu shortcuts, and pre-downloads ~13 GB of AI model weights so your **first render is fast** (no waiting for HuggingFace mid-session).
 Budget 15-45 minutes for the full install (mostly the model download). Grab a coffee.
 After install: **Start Menu → Daydream → Daydream Server**, then open Cinema 4D **→ Extensions → Daydream**.
@@ -37,8 +37,8 @@ After install: **Start Menu → Daydream → Daydream Server**, then open Cinema
 If you prefer to install by hand:
 ```powershell
 # 1. Clone the repo
-git clone https://github.com/Mina-Systems/daydream.git
-cd daydream
+git clone https://github.com/kennethrobin/daydream-release.git
+cd daydream-release
 # 2. Run the setup script (venv, deps, plugin, shortcuts, ~13 GB model prefetch)
 .\setup_windows.ps1
 #    (add -SkipPrefetch if you'd rather download models on-demand)

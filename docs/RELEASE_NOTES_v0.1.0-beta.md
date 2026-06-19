@@ -43,8 +43,8 @@ First public beta release of Daydream (by Mina Systems). Windows + NVIDIA GPU on
 ## Installation
 
 ```powershell
-git clone https://github.com/Mina-Systems/daydream.git
-cd daydream
+git clone https://github.com/kennethrobin/daydream-release.git
+cd daydream-release
 .\setup_windows.ps1
 .\start_server.ps1
 # Then: Cinema 4D > Extensions > Daydream

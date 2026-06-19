@@ -34,10 +34,10 @@ The headline change: we ripped out the two-stage "preview then refine" pipeline.
 Paste into PowerShell:
 
 ```powershell
-iwr -useb https://raw.githubusercontent.com/Mina-Systems/daydream/main/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/kennethrobin/daydream-release/main/install.ps1 | iex
 ```
 
-Or download [install-daydream.bat](https://github.com/Mina-Systems/daydream/raw/main/install-daydream.bat) and double-click.
+Or download [install-daydream.bat](https://github.com/kennethrobin/daydream-release/raw/main/install-daydream.bat) and double-click.
 
 Either option runs the full install: prereq check, repo clone, Python deps, plugin deploy, Start Menu shortcuts, and ~13 GB of model prefetch so your first render is fast. Budget 15-45 minutes.
 

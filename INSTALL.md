@@ -11,17 +11,17 @@ Pick one of these two and skip straight to [First Render](#step-5-first-render) 
 Open PowerShell and paste:
 
 ```powershell path=null start=null
-iwr -useb https://raw.githubusercontent.com/Mina-Systems/daydream/main/install.ps1 | iex
+iwr -useb https://raw.githubusercontent.com/kennethrobin/daydream-release/main/install.ps1 | iex
 ```
 
 ### Option B: Double-click a file
 
-Download [**install-daydream.bat**](https://github.com/Mina-Systems/daydream/raw/main/install-daydream.bat) and double-click it. It will open a window and run the same installer behind the scenes.
+Download [**install-daydream.bat**](https://github.com/kennethrobin/daydream-release/raw/main/install-daydream.bat) and double-click it. It will open a window and run the same installer behind the scenes.
 
 ### What the installer does
 
 1. Checks for Python 3.10+, Git, and an NVIDIA driver. Missing Python / Git can be installed via `winget`; the NVIDIA driver has to be installed manually.
-2. Clones `Mina-Systems/daydream` to `%USERPROFILE%\daydream` (override with `$env:DAYDREAM_INSTALL_DIR` if you want a custom location).
+2. Clones `kennethrobin/daydream-release` to `%USERPROFILE%\daydream` (override with `$env:DAYDREAM_INSTALL_DIR` if you want a custom location).
 3. Installs Python dependencies into a local `.venv\` (~3 GB download).
 4. Deploys the plugin to your Cinema 4D preferences folder.
 5. Creates Start Menu shortcuts: **Daydream Server**, **Update Daydream**, **Download Models**, **Daydream Folder**.
@@ -59,11 +59,11 @@ Open PowerShell and run:
 
 ```powershell path=null start=null
 cd $env:USERPROFILE
-git clone https://github.com/Mina-Systems/daydream.git
-cd daydream
+git clone https://github.com/kennethrobin/daydream-release.git
+cd daydream-release
 ```
 
-This clones the repo to `C:\Users\<you>\daydream\`.
+This clones the repo to `C:\Users\<you>\daydream-release\`.
 
 ## Step 2: Run the Setup Script
 
@@ -237,7 +237,7 @@ They'll re-download when you select that model again.
 ## Updating Daydream
 
 ```powershell path=null start=null
-cd daydream
+cd daydream-release
 git pull
 .\install_plugin.ps1  # Re-deploys the plugin to your C4D prefs folder
 ```
