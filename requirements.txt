@@ -1,0 +1,15 @@
+torch
+torchvision
+torchaudio
+diffusers
+transformers
+accelerate
+safetensors
+peft
+huggingface_hub
+Pillow
+controlnet-aux
+opencv-python-headless
+matplotlib
+realesrgan
+basicsr

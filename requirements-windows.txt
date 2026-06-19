@@ -1,0 +1,28 @@
+# KR Render — Windows (CUDA) Requirements
+# Install with: pip install -r requirements-windows.txt
+# PyTorch CUDA 12.6 (compatible with NVIDIA drivers 550+ including CUDA 13.x)
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch
+torchvision
+torchaudio
+
+# Diffusion stack
+diffusers
+transformers
+accelerate
+safetensors
+peft
+huggingface_hub
+
+# Image processing
+Pillow
+controlnet-aux
+opencv-python-headless
+matplotlib
+
+# Real-ESRGAN upscaler (Stage 3)
+realesrgan
+basicsr
+
+# Optional: faster attention on CUDA (recommended for RTX 3090)
+xformers

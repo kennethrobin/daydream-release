@@ -1,0 +1,8 @@
+{
+    "install_dir":  "C:\\Users\\YOUR_USERNAME\\daydream",
+    "server_dir":  "C:\\Users\\YOUR_USERNAME\\daydream\\dist\\server\\DaydreamServer",
+    "runtime_base_dir":  "C:\\Users\\YOUR_USERNAME\\daydream\\dist\\server\\DaydreamServer",
+    "server_bin_path":  "C:\\Users\\YOUR_USERNAME\\daydream\\dist\\server\\DaydreamServer\\daydream_server.exe",
+    "loras_dir":  "C:\\Users\\YOUR_USERNAME\\daydream\\loras",
+    "output_dir":  "C:\\Users\\YOUR_USERNAME\\AppData\\Roaming\\Daydream\\output"
+}

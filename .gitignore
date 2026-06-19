@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated images (large, don't commit)
+output/*.png
+output/*.jpg
+
+# Model cache (downloaded separately per machine)
+*.safetensors
+*.ckpt
+*.bin
+*.pth
+
+# OS
+.DS_Store
+
+# Keep directory structure
+!output/.gitkeep
+!test_images/.gitkeep
